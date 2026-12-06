@@ -94,8 +94,8 @@ thresholds · dropping the hand gate · re-asking the filter later in a track. E
 ## Reproduce
 
 - **On Kaggle**: copy the [reproduction notebook](https://www.kaggle.com/code/ofmate01/who-moves-detections),
-  attach the competition data, GPU T4 x2, run all. It clones this repository at the final commit and writes
-  `submission.csv`.
+  attach the competition data, GPU T4 x2, run all. It clones this repository at the final commit (`08b2ffc`,
+  tag `kaggle-final`) and writes `submission.csv`.
 - **Locally**: `pip install -r requirements.txt`, set `paths.data_dir` in `config.yaml` (or `WHOMOVES_DATA_DIR`),
   then `scripts/run_detect.py --tiles 2x2` on the videos and `scripts/final_pipeline.py` (see its docstring).
   `pytest` checks the metric: with the data in place, the reference answer scores exactly 1.0.
